@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nosso céu</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky"></div>
+<canvas id="stars"></canvas>
+
+<main>
+<div class="bar"><b>nosso céu ★</b><div class="ctl"><button id="hm" aria-label="Início">⌂</button><button id="pv" aria-label="Anterior">‹</button><button id="nx" aria-label="Próximo">›</button></div></div>
+<nav id="tabs" aria-label="Menu"></nav>
+<div class="panes">
+<section class="top">
+  <div class="eyebrow">Iago ★ Kailla • 2 e 6 meses de nós</div>
+  <h1>Para você, meu sol e minha lua</h1>
+  <p>toque no astro e veja o céu mudar</p>
+  <button id="astro" aria-label="Trocar entre dia e noite"></button>
+  <div id="phrase">é noite… e a lua que eu vejo daqui é a mesma que você vê daí ★</div>
+</section>
+
+<section class="card">
+  <h2>Tempo de nós dois</h2>
+  <div class="timer"><div><b id="td">0</b><span>dias</span></div><div><b id="th">0</b><span>horas</span></div><div><b id="tm">0</b><span>min</span></div><div><b id="ts">0</b><span>seg</span></div></div>
+  <div id="beat" aria-hidden="true">♥</div>
+  <p class="tsub">e contando, a cada batida ♥</p>
+  <div class="facts" id="facts"></div>
+  <div class="next"><div class="nl"><span>próximo aniversário</span><b id="nd"></b></div><div class="bar2"><i id="nb"></i><em id="nh">♥</em></div><small id="nt"></small></div>
+</section>
+
+<section class="duo">
+  <button class="card sl" id="slS" data-k="sun"><div class="ic" style="color:#ffc65c">☀</div><h2>Sol</h2><p>É o que você faz com os meus dias: aquece, ilumina e deixa tudo mais leve.</p><small>toque no sol</small></button>
+  <button class="card sl" id="slM" data-k="moon"><div class="ic" style="color:#e9e0ff">☾</div><h2>Lua</h2><p>É o que você é nas minhas noites: calma, abrigo e a minha luz favorita.</p><small>toque na lua</small></button>
+</section>
+
+<section class="card">
+  <h2>Faça um pedido</h2>
+  <p>Escreve aqui e solta pro céu ★</p>
+  <form class="wish" id="wf"><input id="wi" autocomplete="off" maxlength="80" placeholder="meu pedido é…" aria-label="Seu pedido"><button class="btn" aria-label="Enviar pedido">★</button></form>
+  <div id="wmsg"></div>
+</section>
+
+<section class="card">
+  <h2>Pegue uma estrela</h2>
+  <p id="caught">Cada estrela que cai traz um pedacinho do que eu sinto por você.</p>
+  <button class="btn" id="catch">pegar uma estrela</button>
+</section>
+
+<section class="card">
+  <h2>Ligue as estrelas</h2>
+  <p>Toque nas estrelas na ordem, do 1 ao 10, e descubra a constelação</p>
+  <div id="cg"><svg id="cl" viewBox="0 0 100 100" preserveAspectRatio="none"></svg></div>
+  <p id="cmsg"></p>
+  <form id="nf" class="wish" hidden><input id="ni" autocomplete="off" maxlength="30" placeholder="o nome da nossa constelação…" aria-label="Nome da constelação"><button class="btn" aria-label="Batizar constelação">★</button></form>
+  <button class="btn ghost" id="creset" hidden>jogar de novo</button>
+</section>
+
+<section class="card">
+  <h2>Uma última coisa…</h2>
+  <p>O sol e a lua quase nunca se encontram…mas com você é diferente...</p>
+  <div id="ecl"><div id="esun"></div><div id="emoon"></div><em id="ekm"></em><span class="el l1">Kailla<small></small></span><span class="el l2">Iago<small></small></span></div>
+  <button class="btn" id="openenv">Aproximar</button>
+  <div id="letter">
+    <p>Dizem que um eclipse é raro, que o sol e a lua passam a vida se procurando e só às vezes se alinham.</p>
+    <p>Há mais de 2 anos, a gente se alinhou. E mesmo com tanto tempo em que ficamos quilômetros longe, hoje eu olho pro céu sabendo que agora tenho você.</p>
+    <p>E desde então, meu céu nunca mais foi o mesmo.</p>
+    <p class="big">Em breve, a nova cidade. Um dia, a nova e nossa casa.</p>
+    <p>Feliz 2 e 6 meses, meu amor ♥</p>
+  </div>
+</section>
+</div>
+<div class="pg" id="pg"></div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
